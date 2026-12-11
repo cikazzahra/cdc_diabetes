@@ -60,7 +60,7 @@ def page_beranda(df, stats, ml_res):
     </div>
     """, unsafe_allow_html=True)
     
-    st.markdown("### Alur Pengerjaan (Pekan 1 – Pekan 5)")
+    st.markdown("### Alur Pengerjaan")
     steps = [
         ("1. Dataset", "Profil 253.680 responden, 21 indikator kesehatan & target biner"),
         ("2. EDA & Kualitas", "Cek 24.206 duplikat, distribusi BMI, deteksi outlier & uji VIF"),
